@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carousel with Timeline</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <section class="top-destinations">
+        <div class="gap-10"></div>
+        <div class="container">
+            <div class="is-flex align-items-center justify-content-between">
+                <div class="heading-cta is-flex align-items-center justify-content-between mar-b-5">
+                    <h2 class="font-size-48 font-glook no-margin-bottom">Top Destinations</h2>
+                </div>
+                <div class="heading-cta">
+                    <a href="#" class="brand-primary font-size-base">Explore Destinations</a>
+                </div>
+            </div>
+            <div class="gap-4"></div>
+        </div>
+        <div class="gap-10"></div>
+
+        <div class="carousel">
+            <div class="list">
+                <div class="item"
+                    style="background-image: url(https://ctpackages.wordpoets.com/wp-content/uploads/2023/10/pexels-photo-10756695.jpeg);">
+                    <div class="content">
+                        <div class="brand-white font-glook font-size-70 font-regular text-uppercase mar-b-1">Andaman
+                        </div>
+                        <div class="des">Prices starting at 20,999 per person</div>
+                        <div class="btn-group">
+                            <button>See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://ctpackages.wordpoets.com/wp-content/uploads/2023/09/bhanuka-dilshan-zwsp-nfH4Xk-unsplash.jpg);">
+                    <div class="content">
+                        <div class="brand-white font-glook font-size-70 font-regular text-uppercase mar-b-1">Bali</div>
+                        <div class="des">The Island of Tropical Bliss</div>
+                        <div class="btn-group">
+                            <button>See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://ctpackages.wordpoets.com/wp-content/uploads/2023/10/group-people-camels-desert_181624-59627-1.jpg);">
+                    <div class="content">
+                        <div class="brand-white font-glook font-size-70 font-regular text-uppercase mar-b-1">Bahrain
+                        </div>
+                        <div class="des">Prices starting at 20,999 per person</div>
+                        <div class="btn-group">
+                            <button>See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://ctpackages.wordpoets.com/wp-content/uploads/2023/09/pexels-stiven-rivera-18801047.jpg);">
+                    <div class="content">
+                        <div class="brand-white font-glook font-size-70 font-regular text-uppercase mar-b-1">Saudi
+                            Arabia</div>
+                        <div class="des">Prices starting at 20,999 per person</div>
+                        <div class="btn-group">
+                            <button>See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://ctpackages.wordpoets.com/wp-content/uploads/2023/10/pexels-photo-10756695.jpeg);">
+                    <div class="content">
+                        <div class="brand-white font-glook font-size-70 font-regular text-uppercase mar-b-1">Thailand
+                        </div>
+                        <div class="des">Land of Smiles and Adventure</div>
+                        <div class="btn-group">
+                            <button>See More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="item"
+                    style="background-image: url(https://ctpackages.wordpoets.com/wp-content/uploads/2023/09/bhanuka-dilshan-zwsp-nfH4Xk-unsplash.jpg);">
+                    <div class="content">
+                        <div class="brand-white font-glook font-size-70 font-regular text-uppercase mar-b-1">Malaysia
+                        </div>
+                        <div class="des">Truly Asia Experience</div>
+                        <div class="btn-group">
+                            <button>See More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <div class="container">
+                <div class="arrows">
+                    <button class="prev">&lt;</button>
+                    <button class="next">&gt;</button>
+                </div>
+                <div class="gap-5"></div>
+
+                <!-- Timeline Container -->
+                <div class="timeline-container">
+                    <div class="timeline-bar"></div>
+                    <div class="timeline-indicator"></div>
+                    <div class="timeline-dots" id="timeline-dots">
+                        <!-- Dots will be generated dynamically by JavaScript -->
+                    </div>
+                    <img src="https://ctpackages.wordpoets.com/wp-content/uploads/2025/07/Location-Image.png"
+                        class="location-icon" alt="Location" />
+                </div>
+            </div>
+
+            <!-- Optional: Time running indicator -->
+            <!-- <div class="timeRunning"></div> -->
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
